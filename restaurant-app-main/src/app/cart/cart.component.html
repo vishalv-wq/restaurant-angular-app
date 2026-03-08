@@ -1,0 +1,32 @@
+<h2 class="cart-title">Your Cart</h2>
+
+<div class="cart-container">
+
+<div *ngIf="cartItems.length === 0" class="empty">
+Cart is empty
+</div>
+
+<div *ngFor="let item of cartItems" class="cart-item">
+
+<div class="item-info">
+<h3>{{item.name}}</h3>
+<p>₹{{item.price}}</p>
+</div>
+
+<button (click)="removeItem(item)">Remove</button>
+
+</div>
+
+<div *ngIf="cartItems.length > 0" class="cart-summary">
+
+<h3>Total: ₹{{total}}</h3>
+
+<button class="clear-btn" (click)="clearCart()">Clear Cart</button>
+
+<a routerLink="/checkout" class="checkout-btn">
+Proceed to Checkout
+</a>
+
+</div>
+
+</div>

@@ -1,0 +1,23 @@
+.success-container{
+text-align:center;
+margin-top:80px;
+}
+
+.success-container h2{
+color:green;
+font-size:28px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+background:#2a73cc;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1f5ca5;
+}

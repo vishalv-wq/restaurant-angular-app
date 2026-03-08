@@ -1,0 +1,25 @@
+<div class="detail-container" *ngIf="selectedItem">
+
+  <div class="detail-card">
+
+    <img class="food-img" [src]="selectedItem.image" alt="{{selectedItem.name}}">
+
+    <div class="detail-content">
+
+      <h2>{{selectedItem.name}}</h2>
+
+      <p class="description">{{selectedItem.description}}</p>
+
+      <p class="price">₹{{selectedItem.price}}</p>
+
+      <button (click)="addToCart()">Add to Cart</button>
+
+      <button routerLink="/menu" class="back-btn">
+        ← Back to Menu
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

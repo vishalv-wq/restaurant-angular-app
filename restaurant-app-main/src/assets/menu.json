@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita Pizza",
+    "price": 199,
+    "description": "Classic cheese pizza",
+    "image": "assets/images/pizza.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Veg Burger",
+    "price": 149,
+    "description": "Served with fries",
+    "image": "assets/images/burger.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Pasta Alfredo",
+    "price": 179,
+    "description": "Creamy white sauce pasta",
+    "image": "assets/images/pasta.jpg"
+  }
+]

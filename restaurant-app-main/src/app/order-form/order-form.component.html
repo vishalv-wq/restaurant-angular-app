@@ -1,0 +1,27 @@
+<div class="checkout-container">
+
+<h2>Checkout</h2>
+
+<form (ngSubmit)="placeOrder()">
+
+<label>Name</label>
+<input type="text" [(ngModel)]="order.name" name="name" required>
+
+<label>Email</label>
+<input type="email" [(ngModel)]="order.email" name="email" required>
+
+<label>Address</label>
+<textarea [(ngModel)]="order.address" name="address" required></textarea>
+
+<label>Payment Method</label>
+<select [(ngModel)]="order.payment" name="payment">
+<option>Cash on Delivery</option>
+<option>UPI</option>
+<option>Card</option>
+</select>
+
+<button type="submit">Place Order</button>
+
+</form>
+
+</div>
